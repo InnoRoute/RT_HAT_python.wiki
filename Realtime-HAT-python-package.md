@@ -4,19 +4,27 @@ See https://github.com/InnoRoute/RealtimeHAT
 * clone https://github.com/InnoRoute/RT_HAT_python and have a look into the examples folder
 * follow the tutorials on https://github.com/InnoRoute/RealtimeHAT/wiki
 
-## bin
+## binaries
 
 ### INR_FPGA_license
 * Displays license information and a FPGA feature list
 
 ### INR_FPGA_status
+* Displays status information of the FPGA
 
 ### INR_change_bitstream
+* Replaces update-bitstream
+* Displays available bistreams and installs selected
+run `sudo INR_change_bitstream`
 
 ## examples
 
 ### SIGGEN_test.py
+run `python3 SIGGEN_test.py`
 
 ### TAS_test.py
+run `python3 TAS_test.py`
 
 ### fpga_status.py
+run `python3 fpga_status.py`
+* Displays status information of the FPGA
