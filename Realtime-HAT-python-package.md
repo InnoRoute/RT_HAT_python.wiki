@@ -52,3 +52,10 @@ run `python3 fpga_status.py`
 ### RT_HAT_FPGA.status
 `RT_HAT_FPGA.status()`
 * returns FPGA status information
+
+### RT_HAT_SIGGEN.set
+`RT_HAT_SIGGEN.set(DUTY_CYCLE,PERIOD,PHASE,CNT)`
+* DUTY_CYCLE: duty cycle (between 0 and 1)
+* PERIOD: period time (between 0s and 2s, in ns)
+* START: start time (in ns)
+* CNT: count of pulses to generate (0 = infinite)
