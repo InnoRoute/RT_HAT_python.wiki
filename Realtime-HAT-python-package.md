@@ -47,7 +47,7 @@ run `python3 fpga_status.py`
 
 ### RT_HAT_FPGA.init
 `RT_HAT_FPGA.init(envfile)`
-* loads environment addresses
+* loads environment addresses from envfile
 
 ### RT_HAT_FPGA.status
 `RT_HAT_FPGA.status()`
