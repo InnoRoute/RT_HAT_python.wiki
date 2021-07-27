@@ -35,7 +35,7 @@ run `python3 fpga_status.py`
 
 ### RT_HAT_TAS.set_GCL
 `RT_HAT_TAS.set_GCL(my_GCL,port)`
-* set GCL of port
+* sets GCL of port
 
 ### RT_HAT_TAS.get_GCL
 `RT_HAT_TAS.get_GCL(port)`
@@ -51,4 +51,4 @@ run `python3 fpga_status.py`
 
 ### RT_HAT_FPGA.status
 `RT_HAT_FPGA.status()`
-* prints FPGA status information
+* returns FPGA status information
