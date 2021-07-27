@@ -1,8 +1,9 @@
 Contains python bindings to control your Realtime-HAT.
 See https://github.com/InnoRoute/RealtimeHAT
 
-* clone https://github.com/InnoRoute/RT_HAT_python and have a look into the examples folder
-* follow the tutorials on https://github.com/InnoRoute/RealtimeHAT/wiki
+
+* For installation clone `https://github.com/InnoRoute/RT_HAT_python` and have a look into the examples folder
+* Also see the tutorials on https://github.com/InnoRoute/RealtimeHAT/wiki
 
 ## binaries
 
