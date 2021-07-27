@@ -7,6 +7,7 @@ See https://github.com/InnoRoute/RealtimeHAT
 ## bin
 
 ### INR_FPGA_license
+* Displays license information and a FPGA feature list
 
 ### INR_FPGA_status
 
