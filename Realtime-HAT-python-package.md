@@ -34,7 +34,21 @@ run `python3 fpga_status.py`
 ## functions
 
 ### RT_HAT_TAS.set_GCL
+`RT_HAT_TAS.set_GCL(my_GCL,port)`
+* set GCL of port
+
 ### RT_HAT_TAS.get_GCL
+`RT_HAT_TAS.get_GCL(port)`
+* returns GCL of port
+
 ### RT_HAT_TAS.apply
+`RT_HAT_TAS.apply(port)`
+* applies TAS settings to port
+
 ### RT_HAT_FPGA.init
+`RT_HAT_FPGA.init(envfile)`
+* loads environment addresses
+
 ### RT_HAT_FPGA.status
+`RT_HAT_FPGA.status()`
+* prints FPGA status information
