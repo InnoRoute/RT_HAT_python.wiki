@@ -29,3 +29,12 @@ run `python3 TAS_test.py`
 ### fpga_status.py
 run `python3 fpga_status.py`
 * Displays status information of the FPGA
+
+
+## functions
+
+### RT_HAT_TAS.set_GCL
+### RT_HAT_TAS.get_GCL
+### RT_HAT_TAS.apply
+### RT_HAT_FPGA.init
+### RT_HAT_FPGA.status
