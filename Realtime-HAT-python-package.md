@@ -18,6 +18,8 @@ See https://github.com/InnoRoute/RealtimeHAT
 * Displays available bistreams and installs selected
 run `sudo INR_change_bitstream`
 
+### INR-config
+
 ## examples
 
 ### SIGGEN_test.py
