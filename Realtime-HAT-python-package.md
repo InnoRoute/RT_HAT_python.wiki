@@ -22,6 +22,7 @@ run `sudo INR_change_bitstream`
 * Realtime-HAT network mode config and options
 * Select System network configuration mode
 * Allows installation of additional features
+
 run `sudo INR-config`
 
 ## examples
